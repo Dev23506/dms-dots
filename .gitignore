@@ -1,0 +1,17 @@
+# Sensitive auth and session files
+**/auth.json
+**/auth.json.lock
+**/account.json
+**/session.json
+**/stream_cookies.txt
+
+# Logs, databases, locks, and backups
+**/*.log
+**/*.db
+**/*.db-shm
+**/*.db-wal
+**/*.pid
+**/*.backup*
+
+# Binary dconf database
+dconf/

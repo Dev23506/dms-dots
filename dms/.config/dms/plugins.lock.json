@@ -1,0 +1,24 @@
+{
+  "lockfileVersion": 1,
+  "plugins": {
+    "activateLinux": {
+      "repo": "https://github.com/hthienloc/dms-plugins",
+      "path": "activateLinux",
+      "commit": "57e2d433a752066e8c859a87601248267a49a6f7"
+    },
+    "dankDesktopWeather": {
+      "repo": "https://github.com/duxlabs-dev/dux-plugins",
+      "path": "DankDesktopWeather",
+      "commit": "f1a7714d97cca1da09d08ab488499a8d8a23794c"
+    },
+    "materialPlayer": {
+      "repo": "https://github.com/notsopreety/materialPlayer",
+      "commit": "0305afcd246e91c19cc03b44dc4f354ab78621c3"
+    },
+    "quickCapture": {
+      "repo": "https://github.com/hthienloc/dms-plugins",
+      "path": "quickCapture",
+      "commit": "57e2d433a752066e8c859a87601248267a49a6f7"
+    }
+  }
+}

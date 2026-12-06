@@ -1,0 +1,152 @@
+// DMS Window Rules - Managed by Dux Modular Shell
+// Do not edit manually - changes may be overwritten
+
+// @id=dms-floating-windows @name=DMS Floating Windows
+window-rule {
+    match app-id="^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$"
+    open-floating false
+    open-maximized true
+}
+
+// @id=wr_1796392964048320239 @name=org.gnome.Nautilus
+window-rule {
+    match app-id="org.gnome.Nautilus"
+    opacity 0.75
+    open-floating true
+    background-effect {
+        blur true
+        saturation 2
+    }
+}
+
+// @id=wr_1796394007334518366 @name=Whatsapp
+window-rule {
+    match app-id="msedge-hnpfjngllnobngcgfapefoaidbinmjnm-Profile_1"
+    opacity 0.90
+    open-floating false
+    open-maximized true
+    background-effect {
+        blur true
+        saturation 2
+    }
+}
+
+// @id=wr_1796375892425637508 @name=Spotify Web
+window-rule {
+    match app-id="msedge-pjibgclleladliembfgfagdaldikeohf-Default"
+    opacity 0.80
+    open-fullscreen true
+    background-effect {
+        blur true
+        saturation 2
+    }
+}
+
+// @id=wr_1796386607189033227 @name=msedge-hlmikcojlollplnjiknanibohkhoacna-Profile_1
+window-rule {
+    match app-id="^msedge-hlmikcojlollplnjiknanibohkhoacna-Profile_1$"
+    opacity 0.80
+    open-floating true
+    background-effect {
+        blur true
+        saturation 2
+    }
+}
+
+// @id=wr_1796396364194462696 @name=dev.duxlabs.shell
+window-rule {
+    match app-id="^dev.duxlabs.shell$"
+    open-floating true
+}
+
+// @id=wr_1796421752160396688 @name=com.mitchellh.ghostty
+window-rule {
+    match app-id="^com.mitchellh.ghostty$"
+}
+
+// @id=wr_1796462489122576651 @name=themechanger
+window-rule {
+    match app-id="^themechanger$"
+    opacity 0.80
+    background-effect {
+        blur true
+        saturation 2
+    }
+}
+
+// @id=wr_1796464460755975145 @name=org.gnome.Software
+window-rule {
+    match app-id="^org.gnome.Software$"
+    opacity 0.85
+    background-effect {
+        blur true
+        saturation 2
+    }
+}
+
+// @id=wr_1796464997415556597 @name=msedge-bkleekmollcdlfkopjbbggenlhkbhkne-Profile_1
+window-rule {
+    match app-id="^msedge-bkleekmollcdlfkopjbbggenlhkbhkne-Profile_1$"
+    opacity 0.85
+    background-effect {
+        blur true
+        saturation 2
+    }
+}
+
+// @id=wr_1796465080074350642 @name=msedge-ecfjgijeljldigehonfkggjfhaindkgc-Profile_1
+window-rule {
+    match app-id="^msedge-ecfjgijeljldigehonfkggjfhaindkgc-Profile_1$"
+    opacity 0.90
+    background-effect {
+        blur true
+        saturation 2
+    }
+}
+
+// @id=wr_1796466397266223250 @name=dev.duxlabs.files
+window-rule {
+    match app-id="^dev.duxlabs.files$" title="Open files"
+    open-floating true
+}
+
+// @id=wr_1796469922214148706 @name=msedge-fmbigmhppkiefnibbimmonjpjbgnlhim-Default
+window-rule {
+    match app-id="^msedge-fmbigmhppkiefnibbimmonjpjbgnlhim-Default$"
+    open-maximized true
+}
+
+// @id=wr_1796473619875564482 @name=msedge-okkolgldfknecfjnhhglfopimelbaceh-Default
+window-rule {
+    match app-id="^msedge-okkolgldfknecfjnhhglfopimelbaceh-Default$"
+    opacity 0.95
+    background-effect {
+        blur true
+        saturation 2
+    }
+}
+
+// @id=wr_1796482029908590450 @name=mpv
+window-rule {
+    match app-id="^mpv$"
+    open-maximized true
+}
+
+// @id=wr_1796505171415642080 @name=Pinterest
+window-rule {
+    match app-id="^msedge-pgmdgibpghdecnfpfdllbgopbbacglgg-Default$"
+    open-floating false
+    open-maximized true
+}
+
+// @id=wr_1796505488571097108 @name=ImageViewer
+window-rule {
+    match app-id="^org.gnome.Loupe$"
+    open-maximized true
+}
+
+// @id=dms-window-opaque @name=DMS Window Opaque
+window-rule {
+    match app-id="^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$"
+    opacity 1.00
+}

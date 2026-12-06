@@ -1,0 +1,68 @@
+{
+  "entries": [
+    {
+      "title": "Arch + Hyprland Setup. My Daily Driver #Hyprland #arch #linux",
+      "thumbnails": [
+        {
+          "url": "https://i.ytimg.com/vi/Ddu-uxdFmzk/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD_t78NhD-M8BRkJkmRDHeQ4oNK_Q",
+          "height": 202,
+          "width": 360
+        },
+        {
+          "url": "https://i.ytimg.com/vi/Ddu-uxdFmzk/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBgfisZSv-tT6y4tHdF1F84XLjM2w",
+          "height": 404,
+          "width": 720
+        }
+      ],
+      "duration": 103,
+      "view_count": null,
+      "timestamp": 1791244800,
+      "live_status": null,
+      "availability": null,
+      "channel_url": "https://www.youtube.com/channel/UCVcRe3veQ8cquJHk7Zwg_Tg",
+      "uploader_url": "https://www.youtube.com/@sameedyt05",
+      "creators": null,
+      "channel": "SameedYT",
+      "channel_id": "UCVcRe3veQ8cquJHk7Zwg_Tg",
+      "uploader": "SameedYT",
+      "uploader_id": "@sameedyt05",
+      "ie_key": "Youtube",
+      "id": "Ddu-uxdFmzk",
+      "_type": "url",
+      "url": "https://www.youtube.com/watch?v=Ddu-uxdFmzk",
+      "__x_forwarded_for_ip": null
+    },
+    {
+      "title": "coffee (animated music video)",
+      "thumbnails": [
+        {
+          "url": "https://i.ytimg.com/vi/UAJWrOwhbZo/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA5IgBFolMZHnvb82ekcjSRFZlnfA",
+          "height": 202,
+          "width": 360
+        },
+        {
+          "url": "https://i.ytimg.com/vi/UAJWrOwhbZo/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBJ1x7E-jRxnkI9_pAZlOxCYlN9Ug",
+          "height": 404,
+          "width": 720
+        }
+      ],
+      "duration": 147,
+      "view_count": null,
+      "timestamp": 1796421600,
+      "live_status": null,
+      "availability": null,
+      "channel_url": "https://www.youtube.com/channel/UC_ckt9WXL7BrHh4ESN2ydug",
+      "uploader_url": "https://www.youtube.com/@xray.alpha.charlie",
+      "creators": null,
+      "channel": "XrayAlphaCharlie",
+      "channel_id": "UC_ckt9WXL7BrHh4ESN2ydug",
+      "uploader": "XrayAlphaCharlie",
+      "uploader_id": "@xray.alpha.charlie",
+      "ie_key": "Youtube",
+      "id": "UAJWrOwhbZo",
+      "_type": "url",
+      "url": "https://www.youtube.com/watch?v=UAJWrOwhbZo",
+      "__x_forwarded_for_ip": null
+    }
+  ]
+}
